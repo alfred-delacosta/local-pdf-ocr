@@ -28,7 +28,7 @@ copy .env.example .env
 python tasks.py start
 ```
 
-Open `http://127.0.0.1:3000` in your browser.
+Open `http://127.0.0.1:3000` in your browser. That page uses the Local PDF OCR icon in `static/` as the favicon and app icon.
 
 ### Linux / macOS (same app)
 
